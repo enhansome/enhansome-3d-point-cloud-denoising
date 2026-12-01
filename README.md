@@ -145,7 +145,7 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 
 ## 2019
 
-* [Differentiable Surface Splatting for Point-based Geometry Processing](https://arxiv.org/pdf/1906.04173) - Resampling/compression, Deep learning. [Code](https://github.com/yifita/DSS) ⭐ 446 | 🐛 12 | 🌐 Python | 📅 2026-04-13 `rec.` `dl.` 🔸
+* [Differentiable Surface Splatting for Point-based Geometry Processing](https://arxiv.org/pdf/1906.04173) - Resampling/compression, Deep learning. [Code](https://github.com/yifita/DSS) ⭐ 447 | 🐛 12 | 🌐 Python | 📅 2026-04-13 `rec.` `dl.` 🔸
 * [PointCleanNet: Learning to Denoise and Remove Outliers from Dense Point Clouds](https://arxiv.org/pdf/1901.01060) - Deep learning. [Code](https://github.com/mrakotosaon/pointcleannet) ⭐ 293 | 🐛 2 | 🌐 Python | 📅 2020-07-29 `dl.` 🌟
 * [Total denoising: Unsupervised learning of 3D point cloud cleaning (TD)](https://arxiv.org/pdf/1904.07615) - Unsupervised learning. [Code](https://github.com/phermosilla/TotalDenoising) ⚠️ Archived `un.` 🔸
 * [3D Point Cloud Denoising using Graph Laplacian Regularization of a Low Dimensional Manifold Model](https://arxiv.org/pdf/1803.07252) - Variational-based method. [Code](https://github.com/jzengust/ldmm_graph_laplacian_pointcloud_denoise) ⭐ 40 | 🐛 1 | 🌐 MATLAB | 📅 2019-12-20 `var.` 🔸
@@ -308,4 +308,4 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
