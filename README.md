@@ -145,7 +145,7 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 
 ## 2019
 
-* [Differentiable Surface Splatting for Point-based Geometry Processing](https://arxiv.org/pdf/1906.04173) - Resampling/compression, Deep learning. [Code](https://github.com/yifita/DSS) ⭐ 447 | 🐛 12 | 🌐 Python | 📅 2026-04-13 `rec.` `dl.` 🔸
+* [Differentiable Surface Splatting for Point-based Geometry Processing](https://arxiv.org/pdf/1906.04173) - Resampling/compression, Deep learning. [Code](https://github.com/yifita/DSS) ⭐ 448 | 🐛 12 | 🌐 Python | 📅 2026-04-13 `rec.` `dl.` 🔸
 * [PointCleanNet: Learning to Denoise and Remove Outliers from Dense Point Clouds](https://arxiv.org/pdf/1901.01060) - Deep learning. [Code](https://github.com/mrakotosaon/pointcleannet) ⭐ 293 | 🐛 2 | 🌐 Python | 📅 2020-07-29 `dl.` 🌟
 * [Total denoising: Unsupervised learning of 3D point cloud cleaning (TD)](https://arxiv.org/pdf/1904.07615) - Unsupervised learning. [Code](https://github.com/phermosilla/TotalDenoising) ⚠️ Archived `un.` 🔸
 * [3D Point Cloud Denoising using Graph Laplacian Regularization of a Low Dimensional Manifold Model](https://arxiv.org/pdf/1803.07252) - Variational-based method. [Code](https://github.com/jzengust/ldmm_graph_laplacian_pointcloud_denoise) ⭐ 40 | 🐛 1 | 🌐 MATLAB | 📅 2019-12-20 `var.` 🔸
@@ -251,8 +251,8 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 
 ## 2024
 
-* [P2P-Bridge Diffusion Bridges for 3D Point Cloud](https://arxiv.org/pdf/2408.16325) - Deep learning. [Code](https://github.com/matvogel/P2P-Bridge) ⭐ 112 | 🐛 4 | 🌐 Python | 📅 2024-09-30 `dl.` ◼️
-* [TripleMixer A 3D Point Cloud Denoising Model or Adverse Weather](https://arxiv.org/pdf/2408.13802) - Deep learning. [Code](https://github.com/Grandzxw/TripleMixer) ⭐ 81 | 🐛 6 | 🌐 Python | 📅 2026-04-14 `dl.` ◼️
+* [P2P-Bridge Diffusion Bridges for 3D Point Cloud](https://arxiv.org/pdf/2408.16325) - Deep learning. [Code](https://github.com/matvogel/P2P-Bridge) ⭐ 112 | 🐛 5 | 🌐 Python | 📅 2024-09-30 `dl.` ◼️
+* [TripleMixer A 3D Point Cloud Denoising Model or Adverse Weather](https://arxiv.org/pdf/2408.13802) - Deep learning. [Code](https://github.com/Grandzxw/TripleMixer) ⭐ 84 | 🐛 6 | 🌐 Python | 📅 2026-04-14 `dl.` ◼️
 * [PathNet: Path-Selective Point Cloud Denoising](https://3d.bk.tudelft.nl/liangliang/publications/2024/pathnet/PathNet.pdf) - Deep learning. [Code](https://github.com/ZeyongWei/PathNet) ⭐ 48 | 🐛 5 | 🌐 Python | 📅 2024-04-27 `dl.` ◼️
 * [StraightPCF: Straight Point Cloud Filtering](https://arxiv.org/pdf/2405.08322) - Deep learning. [Code](https://github.com/ddsediri/StraightPCF) ⭐ 38 | 🐛 0 | 🌐 Python | 📅 2024-10-07 `dl.` ◼️
 * [Denoising Point Clouds in Latent Space via Graph Convolution and Invertible Neural Network](https://openaccess.thecvf.com/content/CVPR2024/html/Mao_Denoising_Point_Clouds_in_Latent_Space_via_Graph_Convolution_and_CVPR_2024_paper.html) - Deep learning. [Code](https://github.com/yanbiao1/PD-LTS?tab=readme-ov-file) ⭐ 34 | 🐛 4 | 🌐 Python | 📅 2024-08-02 `dl.` ◼️
@@ -289,7 +289,7 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 ## 2026
 
 * [SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising](https://arxiv.org/pdf/2605.26894) - Unsupervised learning, Deep learning. `un.` `dl.` ◼️
-* [Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising](https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_Routing_on_Demand_DSNet_for_Efficient_Progressive_Point_Cloud_Denoising_CVPR_2026_paper.pdf) - Deep learning. [Code](https://github.com/cz-61/DSNet) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-08-12 `dl.` ◼️
+* [Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising](https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_Routing_on_Demand_DSNet_for_Efficient_Progressive_Point_Cloud_Denoising_CVPR_2026_paper.pdf) - Deep learning. [Code](https://github.com/cz-61/DSNet) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-08-12 `dl.` ◼️
 * [Total Generalized Variation Based Point Cloud Denoising](https://doi.org/10.1016/j.cagd.2026.102622) - Variational-based method. `var.` ◼️
 * [DeSnow-GNN: Spatiotemporal Graph Neural Network for Robust LiDAR Point Cloud Denoising in Adverse Weather](https://doi.org/10.1016/j.aei.2026.104449) - Deep learning. `dl.` ◼️
 * [Deterministic Point Cloud Diffusion for Denoising](https://doi.org/10.1109/TVCG.2025.3621633) - Deep learning. `dl.` ◼️
@@ -308,4 +308,4 @@ Citation gradations: ◼️ Less than 5 citations · 🔹 More than 5 citations 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._
