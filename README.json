@@ -1076,7 +1076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:00:45.253Z",
+    "last_updated": "2027-01-02T07:44:12.015Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome 3D point cloud denoising papers",
@@ -1085,7 +1085,7 @@
       "language": "Python",
       "license": "CC0-1.0",
       "last_commit": "2026-11-03T18:54:50Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "agarnung",
       "repo": "awesome-3d-point-cloud-denoising",
       "stars": 131,
